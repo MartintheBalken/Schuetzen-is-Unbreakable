@@ -139,3 +139,5 @@ async function importCase(file){if(!file)return;try{const data=JSON.parse(await 
 const backup=document.createElement('div');backup.style.cssText='max-width:728px;margin:12px auto 28px;padding:12px;color:#473523;background:#e8d8b7;border:1px solid #a48e6d;text-align:center';backup.innerHTML='<small style="color:#473523">NSPD / CASE BACKUP</small><button type="button" onclick="exportCase()">Export Save</button> <button type="button" onclick="document.getElementById(\'caseImport\').click()">Import Save</button><input id="caseImport" type="file" accept=".json,application/json" hidden onchange="importCase(this.files[0]);this.value=\'\'">';document.body.appendChild(backup);
 
 </script></html>
+
+<!-- Pages deployment retry -->
